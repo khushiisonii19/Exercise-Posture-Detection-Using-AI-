@@ -1,0 +1,33 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap");
+
+:root {
+    --primary-color: #f06c4e;
+    --primary-color-rbg: 240, 108, 78;
+    --primary-color-text: #17221f;
+    --secondary-color: #52615b;
+    --coral: #f06c4e;
+    --ink: #17221f;
+    --muted: #718078;
+    --line: #dbe4df;
+    --font-family: "DM Sans", sans-serif;
+    --display-family: "Space Grotesk", sans-serif;
+}
+
+* {
+    font-family: var(--font-family);
+}
+
+body {
+    margin: 0;
+    color: var(--ink);
+    background: #edf4ef;
+    background-image: radial-gradient(circle at 8% 5%, rgba(240, 108, 78, 0.12), transparent 25rem), radial-gradient(circle at 95% 80%, rgba(89, 159, 131, 0.15), transparent 28rem);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.invisible {
+    visibility: hidden;
+}
